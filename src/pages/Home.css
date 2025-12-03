@@ -1,0 +1,242 @@
+.home {
+    min-height: 100vh;
+    background-image: linear-gradient(to bottom right, #e0e7ff, #f3e8ff, #fbcfe8);
+}
+
+.home__container {
+    margin-left: auto;
+    margin-right: auto;
+    padding: 3rem 1rem;
+}
+
+.home__header {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+}
+
+.home__header-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.875rem;
+    font-weight: 500;
+    border: 2px solid rgb(216 180 254);
+    border-radius: 0.75rem;
+    background-color: #ffffff;
+    padding: 0.375rem 0.75rem;
+}
+
+.home__header-button:hover {
+    background-color: rgb(243 244 246);
+}
+
+.home__header-icon {
+    width: 1rem;
+    height: 1rem;
+    margin-right: 0.5rem;
+}
+
+.hero__container {
+    text-align: center;
+    margin-bottom: 3rem;
+    animation: fadeDown 0.8s ease-out forwards;
+}
+
+.hero__avatar {
+    margin-bottom: 1.5rem;
+}
+
+.hero__title-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.hero__title-icon {
+    width: 3rem;
+    height: 3rem;
+}
+
+.hero__title {
+    font-size: 3.75rem;
+    line-height: 1;
+    font-weight: 800;
+    color: transparent;
+    -webkit-background-clip: text;
+    background-clip: text;
+    background-image: linear-gradient(to right, rgb(147, 51, 234), rgb(236, 72, 153));
+}
+
+.hero__subtitle {
+    font-size: 1.5rem;
+    line-height: 2rem;
+    color: rgb(55, 65, 81);
+    font-weight: 600;
+}
+
+.hero__operations {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 1.5rem;
+    max-width: 80rem;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.operation {
+    opacity: 0;
+    transform: translateY(50px);
+    animation: fadeUp 0.6s ease-out forwards;
+}
+
+.home__footer {
+    text-align: center;
+    margin-top: 3rem;
+    opacity: 0;
+    animation: fadeIn 0.8s ease-out forwards;
+    animation-delay: 0.5s;
+}
+
+.home__footer-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.home__footer-button {
+    color: white;
+    font-weight: 700;
+    font-size: 1.25rem;
+    padding: 0.625rem 2rem;
+    border-radius: 1rem;
+    transition: background 0.25s ease-in-out;
+    box-shadow:
+        0 20px 25px -5px rgba(0, 0, 0, 0.1),
+        0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+.home__footer-button-orange {
+    background: linear-gradient(to right, #eab308, #f97316);
+    box-shadow:
+        0 10px 15px -3px rgba(0, 0, 0, 0.1),
+        0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.home__footer-button-orange:hover {
+    background: linear-gradient(to right, #ca8a04, #ea580c);
+}
+
+.home__footer-button-purple {
+    background: linear-gradient(to right, #a855f7, #ec4899);
+}
+
+.home__footer-button-purple:hover {
+    background: linear-gradient(to right, #9333ea, #db2777);
+}
+
+.home__footer-button-blue {
+    background: linear-gradient(to right, #06b6d4, #3b82f6);
+}
+
+.home__footer-button-blue:hover {
+    background: linear-gradient(to right, #0891b2, #2563eb);
+}
+
+.home__instructions-container {
+    display: inline-block;
+    background-color: white;
+    border-radius: 9999px;
+    padding: 1rem 2rem;
+    box-shadow:
+        0 10px 15px -3px rgba(0, 0, 0, 0.1),
+        0 4px 6px -4px rgba(0, 0, 0, 0.1);
+}
+
+.home__instructions {
+    font-size: 1.125rem;
+    color: #4b5563;
+    font-weight: 600;
+}
+
+@media (min-width: 768px) {
+    .hero__operations {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .hero__operations {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.delay-0 {
+    animation-delay: 0s;
+}
+
+.delay-1 {
+    animation-delay: 0.1s;
+}
+
+.delay-2 {
+    animation-delay: 0.2s;
+}
+
+.delay-3 {
+    animation-delay: 0.3s;
+}
+
+.delay-4 {
+    animation-delay: 0.4s;
+}
+
+.delay-5 {
+    animation-delay: 0.5s;
+}
+
+/* animations */
+
+@keyframes fadeDown {
+    0% {
+        transform: translateY(-50px);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* colors */
+
+.text-color__purple {
+    color: rgb(147, 51, 234);
+}
+
+.text-color__pink {
+    color: rgb(236, 72, 153);
+}
